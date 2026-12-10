@@ -1,0 +1,12 @@
+{
+  "slug": "saint-paul-audit",
+  "nodeId": "saint-paul-audit",
+  "title": "Saint Paul spending audit",
+  "shortLabel": "Saint Paul audit",
+  "question": "Where does Saint Paul's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-saint-paul-audit",
+  "benchmarkToolsSha": null
+}
